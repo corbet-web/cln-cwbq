@@ -1,0 +1,375 @@
+{
+  "contract": 1,
+  "tool": {
+    "name": "cwbq",
+    "version": "0.1.0"
+  },
+  "folder": {
+    "digest": "917108e6fb6cb92cc4ca677d1a724ba63f62e571df66ee69581c934c2a3d4f78",
+    "digestIs": "sha256 of the lines '<sha256 of the file, hex>  <path with />' of every file, sorted by the bytes of the path (the same as sha256sum over that list)",
+    "files": 2
+  },
+  "design": {
+    "kind": "web.page",
+    "entries": [
+      "invented"
+    ],
+    "provenance": {
+      "cdsq": {
+        "commit": "5555555555555555555555555555555555555555",
+        "piece": "cdsq"
+      },
+      "entries": {
+        "look": {
+          "commit": "3333333333333333333333333333333333333333",
+          "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+          "piece": "cdsl"
+        },
+        "ui": {
+          "commit": "4444444444444444444444444444444444444444",
+          "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+          "piece": "cdsu"
+        },
+        "web": {
+          "commit": "2222222222222222222222222222222222222222",
+          "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+          "piece": "cdsw"
+        }
+      },
+      "layers": [
+        {
+          "commit": "2222222222222222222222222222222222222222",
+          "kind": "own",
+          "source": "cdsw"
+        },
+        {
+          "commit": "3333333333333333333333333333333333333333",
+          "kind": "own",
+          "source": "cdsl"
+        },
+        {
+          "commit": "4444444444444444444444444444444444444444",
+          "kind": "own",
+          "source": "cdsu"
+        }
+      ],
+      "loading": {
+        "commit": "1111111111111111111111111111111111111111",
+        "piece": "cdsa"
+      }
+    }
+  },
+  "verdict": "failed",
+  "unproven": [
+    "cwbq.leak",
+    "cwbq.secret",
+    "cdsq.web.character",
+    "cdsq.web.signature",
+    "cdsq.web.section-budget"
+  ],
+  "unmeasured": [],
+  "checks": [
+    {
+      "id": "cwbq.a11y",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "width": 360,
+      "seen": "landmark-one-main (moderate): Document should have one main landmark",
+      "where": "1 element(s), first html: Document does not have a main landmark",
+      "reason": "axe-core finds a violation",
+      "note": "on the screens 360 light, 360 dark, 768 light, 768 dark, 1280 light, 1280 dark, 1440 light, 320 light, 390 light"
+    },
+    {
+      "id": "cwbq.a11y",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "width": 360,
+      "seen": "region (moderate): All page content should be contained by landmarks",
+      "where": "1 element(s), first h1: Some page content is not contained by landmarks",
+      "reason": "axe-core finds a violation",
+      "note": "on the screens 360 light, 360 dark, 768 light, 768 dark, 1280 light, 1280 dark, 1440 light, 320 light, 390 light"
+    },
+    {
+      "id": "cwbq.overflow",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.offscreen",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.empty",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.image",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.console",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.request",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.csp",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.placeholder",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.link",
+      "state": "passed",
+      "who": "code"
+    },
+    {
+      "id": "cwbq.leak",
+      "state": "unproven",
+      "who": "code",
+      "reason": "leak-scan is not configured: CWBQ_LEAKSCAN names the program, CWBQ_LEAK_PATTERNS its patterns"
+    },
+    {
+      "id": "cwbq.secret",
+      "state": "unproven",
+      "who": "code",
+      "reason": "gitleaks is not installed"
+    },
+    {
+      "id": "cdsq.web.character",
+      "state": "unproven",
+      "who": "model",
+      "wanted": [
+        "calm",
+        "plain"
+      ],
+      "reason": "Nobody has answered. Question for a model or a person: Does the page look calm and plain?"
+    },
+    {
+      "id": "cdsq.web.signature",
+      "state": "unproven",
+      "who": "person",
+      "wanted": "one dot under the first text",
+      "reason": "Nobody has answered. Question for a person: Is the single dot clearly recognisable?"
+    },
+    {
+      "id": "cdsq.web.content-width",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "width": 1440,
+      "wanted": 960,
+      "seen": "1424px in a 1440px window",
+      "reason": "the main container is not 960px wide",
+      "note": "Kept when: The page keeps it. cdsq reason: dimensions"
+    },
+    {
+      "id": "cdsq.web.measure",
+      "state": "passed",
+      "who": "code",
+      "wanted": [
+        45,
+        90
+      ],
+      "note": "nothing to measure: no running text on this page."
+    },
+    {
+      "id": "cdsq.web.section-budget",
+      "state": "unproven",
+      "who": "code",
+      "page": "index.html",
+      "width": 1280,
+      "wanted": [
+        2,
+        4
+      ],
+      "reason": "the page has no <main>, so its body sections cannot be told. Nobody has answered. Question for a model or a person: Is this so: The page keeps it?"
+    },
+    {
+      "id": "cdsq.web.weight-budget",
+      "state": "passed",
+      "who": "code",
+      "wanted": 170,
+      "seen": "0.1 KB in 1 requests",
+      "note": "first load without scrolling, 1280px, empty cache: bodies of the folder's files, text compressed with brotli quality 4, other files as they are, without headers; foreign hosts as received"
+    },
+    {
+      "id": "cdsq.web.font-loading",
+      "state": "passed",
+      "who": "code",
+      "wanted": "system-only",
+      "seen": "0 @font-face rules, 0 loaded, 0 font requests, foreign: none"
+    },
+    {
+      "id": "cdsq.web.share-card",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "wanted": "large-card",
+      "seen": "og:title is missing; og:description is missing; og:url is missing; og:image is missing; twitter:card is not summary_large_image",
+      "reason": "the page has no complete large-card",
+      "note": "Kept when: The page keeps it."
+    },
+    {
+      "id": "cdsq.web.machine-views",
+      "state": "failed",
+      "who": "code",
+      "wanted": [
+        "sitemap",
+        "llms-txt"
+      ],
+      "seen": "sitemap: it is not there",
+      "reason": "sitemap is not published",
+      "note": "Kept when: The page keeps it."
+    },
+    {
+      "id": "cdsq.web.machine-views",
+      "state": "failed",
+      "who": "code",
+      "wanted": [
+        "sitemap",
+        "llms-txt"
+      ],
+      "seen": "llms-txt: llms.txt is not there",
+      "reason": "llms-txt is not published",
+      "note": "Kept when: The page keeps it."
+    },
+    {
+      "id": "cdsq.web.whole.web.landmarks",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "seen": "landmark-one-main at html; region at h1",
+      "reason": "axe-core finds a violation",
+      "note": "Kept when: The page keeps it."
+    },
+    {
+      "id": "cdsq.web.whole.web.alt_text",
+      "state": "passed",
+      "who": "code",
+      "note": "nothing to measure: no picture on this page."
+    },
+    {
+      "id": "cdsq.web.whole.web.reflow",
+      "state": "passed",
+      "who": "code",
+      "seen": "reflows"
+    },
+    {
+      "id": "cdsq.look.ground",
+      "state": "passed",
+      "who": "code",
+      "wanted": "#ffffff",
+      "seen": "#ffffff",
+      "note": "Delta E (CIELAB 1976) at most 2, read in the light scheme"
+    },
+    {
+      "id": "cdsq.look.ink",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "width": 1280,
+      "wanted": "#111111",
+      "seen": "#000000",
+      "reason": "the running text is not in #111111",
+      "note": "Kept when: The page keeps it. Delta E (CIELAB 1976) at most 2, read in the light scheme"
+    },
+    {
+      "id": "cdsq.look.accent",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "width": 1280,
+      "wanted": "#0b57d0",
+      "seen": "#000000",
+      "reason": "nothing on the page is in the accent #0b57d0",
+      "note": "Kept when: The page keeps it. Delta E (CIELAB 1976) at most 2, read in the light scheme"
+    },
+    {
+      "id": "cdsq.look.polarity",
+      "state": "passed",
+      "who": "code",
+      "wanted": "light",
+      "seen": "ground #ffffff (luminance 1.00), ink luminance 0.00"
+    },
+    {
+      "id": "cdsq.look.contrast-min",
+      "state": "passed",
+      "who": "code",
+      "wanted": 4.5
+    },
+    {
+      "id": "cdsq.look.display-face",
+      "state": "failed",
+      "who": "code",
+      "page": "index.html",
+      "width": 1280,
+      "wanted": [
+        "system-ui",
+        "sans-serif"
+      ],
+      "seen": "Times New Roman (h1)",
+      "reason": "display text does not ask for system-ui first",
+      "note": "Kept when: The page keeps it."
+    },
+    {
+      "id": "cdsq.look.body-face",
+      "state": "passed",
+      "who": "code",
+      "wanted": [
+        "Georgia",
+        "serif"
+      ],
+      "note": "nothing to measure: no running text on this page."
+    },
+    {
+      "id": "cdsq.look.mono-face",
+      "state": "passed",
+      "who": "code",
+      "wanted": [
+        "ui-monospace",
+        "monospace"
+      ],
+      "note": "nothing to measure: no code on this page."
+    },
+    {
+      "id": "cdsq.ui.target-size",
+      "state": "passed",
+      "who": "code",
+      "wanted": 24,
+      "note": "nothing to measure: no pointer target on this page. links inside a sentence are excepted, as in WCAG 2.5.8; invisible hit padding made with pseudo-elements is not counted"
+    },
+    {
+      "id": "cdsq.look.type-base",
+      "state": "passed",
+      "who": "code",
+      "wanted": 16,
+      "seen": 16.0
+    },
+    {
+      "id": "cdsq.look.whole.colour.contrast_composited",
+      "state": "passed",
+      "who": "code",
+      "seen": "every text holds it",
+      "note": "4.5:1, 4.6:1 on half-transparent fills; hover and selection are not set off"
+    }
+  ],
+  "origins": [],
+  "allowed": [],
+  "served": [
+    "/mcp"
+  ]
+}

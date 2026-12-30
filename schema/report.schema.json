@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://git.corbet.ch/corbet-web/cln-cwbq/schema/report.schema.json",
+  "title": "cwbq report, contract 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract", "tool", "folder", "verdict", "unproven", "unmeasured", "checks", "origins", "allowed"],
+  "properties": {
+    "contract": { "const": 1 },
+    "tool": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "version"],
+      "properties": { "name": { "type": "string" }, "version": { "type": "string" } }
+    },
+    "folder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["digest", "digestIs", "files"],
+      "properties": {
+        "digest": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "digestIs": { "type": "string" },
+        "files": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "design": {
+      "description": "The design the folder was held against, as the design file gave it. Absent when none was given.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "entries", "provenance"],
+      "properties": { "kind": true, "entries": true, "provenance": true }
+    },
+    "verdict": { "enum": ["passed", "failed", "unproven"] },
+    "unproven": { "type": "array", "items": { "type": "string" } },
+    "unmeasured": {
+      "description": "Ids nobody can measure yet. Said, and left out of the verdict.",
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "checks": { "type": "array", "items": { "$ref": "#/$defs/check" } },
+    "origins": { "type": "array", "items": { "type": "string" } },
+    "allowed": {
+      "description": "What an @allow-line of the pattern file let through, as path:line: kind. Never the text or the pattern.",
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "served": {
+      "description": "The paths given with --served: the host answers them itself. Absent when none was given.",
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "$defs": {
+    "state": { "enum": ["passed", "failed", "unproven", "unmeasured"] },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "state", "who"],
+      "properties": {
+        "id": { "type": "string" },
+        "state": { "$ref": "#/$defs/state" },
+        "who": { "enum": ["code", "model", "person"] },
+        "page": { "type": "string" },
+        "width": { "type": "integer", "minimum": 1 },
+        "wanted": true,
+        "seen": true,
+        "where": { "type": "string" },
+        "reason": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    }
+  }
+}

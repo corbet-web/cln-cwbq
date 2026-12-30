@@ -1,0 +1,8 @@
+body { margin: 0; background: #ffffff; color: #111111; font: 16px/1.5 Georgia, serif; }
+header, main, footer { box-sizing: border-box; max-width: 960px; margin: 0 auto; padding: 0 16px; }
+h1, h2 { font-family: system-ui, sans-serif; }
+p { max-width: 65ch; }
+pre { overflow-x: auto; }
+pre, code { font-family: ui-monospace, monospace; }
+a { color: #0b57d0; }
+a.button { display: inline-block; min-height: 24px; padding: 8px 16px; background: #0b57d0; color: #ffffff; }

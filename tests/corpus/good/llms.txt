@@ -1,0 +1,3 @@
+# Weekly cleanup
+
+Bounded journals and a weekly cleanup for small machines.

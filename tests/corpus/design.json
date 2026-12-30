@@ -1,0 +1,328 @@
+{
+ "contract": 1,
+ "kind": "web.page",
+ "provenance": {
+  "loading": {
+   "piece": "cdsa",
+   "commit": "1111111111111111111111111111111111111111"
+  },
+  "layers": [
+   {
+    "kind": "own",
+    "source": "cdsw",
+    "commit": "2222222222222222222222222222222222222222"
+   },
+   {
+    "kind": "own",
+    "source": "cdsl",
+    "commit": "3333333333333333333333333333333333333333"
+   },
+   {
+    "kind": "own",
+    "source": "cdsu",
+    "commit": "4444444444444444444444444444444444444444"
+   }
+  ],
+  "entries": {
+   "look": {
+    "piece": "cdsl",
+    "commit": "3333333333333333333333333333333333333333",
+    "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "ui": {
+    "piece": "cdsu",
+    "commit": "4444444444444444444444444444444444444444",
+    "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "web": {
+    "piece": "cdsw",
+    "commit": "2222222222222222222222222222222222222222",
+    "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+   }
+  },
+  "cdsq": {
+   "piece": "cdsq",
+   "commit": "5555555555555555555555555555555555555555"
+  }
+ },
+ "checks": [
+  {
+   "id": "cdsq.web.character",
+   "category": "web",
+   "entry": "invented",
+   "field": "character",
+   "value": [
+    "calm",
+    "plain"
+   ],
+   "who": "model",
+   "how": "Invented for the tests.",
+   "ask": "Does the page look calm and plain?",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.signature",
+   "category": "web",
+   "entry": "invented",
+   "field": "signature",
+   "value": "one dot under the first text",
+   "who": "person",
+   "how": "Invented for the tests.",
+   "ask": "Is the single dot clearly recognisable?",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.content-width",
+   "category": "web",
+   "entry": "invented",
+   "field": "content-width",
+   "value": 960,
+   "unit": "px",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "layout.content_width",
+   "kept": "The page keeps it.",
+   "reason": "dimensions"
+  },
+  {
+   "id": "cdsq.web.measure",
+   "category": "web",
+   "entry": "invented",
+   "field": "measure",
+   "value": [
+    45,
+    90
+   ],
+   "unit": "characters",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "type.line_measure",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.section-budget",
+   "category": "web",
+   "entry": "invented",
+   "field": "section-budget",
+   "value": [
+    2,
+    4
+   ],
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.section_count",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.weight-budget",
+   "category": "web",
+   "entry": "invented",
+   "field": "weight-budget",
+   "value": 170,
+   "unit": "KB transferred",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.transfer_kb",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.font-loading",
+   "category": "web",
+   "entry": "invented",
+   "field": "font-loading",
+   "value": "system-only",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.font_loading",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.share-card",
+   "category": "web",
+   "entry": "invented",
+   "field": "share-card",
+   "value": "large-card",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.share_card",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.machine-views",
+   "category": "web",
+   "entry": "invented",
+   "field": "machine-views",
+   "value": [
+    "sitemap",
+    "llms-txt"
+   ],
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.machine_views",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.whole.web.landmarks",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.landmarks",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.whole.web.alt_text",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.alt_text",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.web.whole.web.reflow",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "web.reflow",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.ground",
+   "category": "look",
+   "entry": "invented",
+   "field": "ground",
+   "value": "#ffffff",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "colour.srgb",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.ink",
+   "category": "look",
+   "entry": "invented",
+   "field": "ink",
+   "value": "#111111",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "colour.srgb",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.accent",
+   "category": "look",
+   "entry": "invented",
+   "field": "accent",
+   "value": "#0b57d0",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "colour.srgb",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.polarity",
+   "category": "look",
+   "entry": "invented",
+   "field": "polarity",
+   "value": "light",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "colour.polarity",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.contrast-min",
+   "category": "look",
+   "entry": "invented",
+   "field": "contrast-min",
+   "value": 4.5,
+   "unit": "ratio",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "colour.contrast",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.display-face",
+   "category": "look",
+   "entry": "invented",
+   "field": "display-face",
+   "value": [
+    "system-ui",
+    "sans-serif"
+   ],
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "type.font_family",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.body-face",
+   "category": "look",
+   "entry": "invented",
+   "field": "body-face",
+   "value": [
+    "Georgia",
+    "serif"
+   ],
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "type.font_family",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.mono-face",
+   "category": "look",
+   "entry": "invented",
+   "field": "mono-face",
+   "value": [
+    "ui-monospace",
+    "monospace"
+   ],
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "type.font_family",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.ui.target-size",
+   "category": "ui",
+   "entry": "invented",
+   "field": "target-size",
+   "value": 24,
+   "unit": "px",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "layout.target_size",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.type-base",
+   "category": "look",
+   "entry": "invented",
+   "field": "type-base",
+   "value": 16,
+   "unit": "px",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "type.font_size",
+   "kept": "The page keeps it."
+  },
+  {
+   "id": "cdsq.look.whole.colour.contrast_composited",
+   "category": "look",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "Invented for the tests.",
+   "measure": "colour.contrast_composited",
+   "kept": "The page keeps it."
+  }
+ ],
+ "unchecked": []
+}

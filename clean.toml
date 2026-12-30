@@ -1,0 +1,4 @@
+# What the clean version may hold: all of this repository but its CI files.
+folders = [".", "LICENSES", "docs", "schema", "src", "src/browser", "src/measures", "tests/corpus", "tests/corpus/good", "tests/corpus/tools", "tests/it"]
+types = [".gitignore", "_headers", "css", "gitleaks", "html", "js", "json", "leak-scan", "lock", "md", "png", "rs", "svg", "toml", "txt", "xml"]
+works = ["works"]

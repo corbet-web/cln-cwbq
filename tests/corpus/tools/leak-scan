@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""Stand-in for leak-scan: same arguments and exit codes (0 clean, 1 found)."""
+import pathlib
+import re
+import sys
+
+args = sys.argv[1:]
+patterns, root = args[args.index("--patterns") + 1], pathlib.Path(args[-1])
+rules = [line.split(None, 1) for line in open(patterns) if line.strip() and line[0] not in "#@"]
+found = 0
+for path in sorted(root.rglob("*")):
+    if not path.is_file():
+        continue
+    for number, line in enumerate(path.read_text(errors="replace").splitlines(), 1):
+        for kind, pattern in rules:
+            if re.search(pattern.strip(), line):
+                print(f"{path}:{number}: {kind}")
+                found = 1
+sys.exit(found)

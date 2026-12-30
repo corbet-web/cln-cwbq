@@ -1,0 +1,3 @@
+# Invented private values for the tests. Never real ones.
+host \bsecretbox\b
+address \b10\.99\.\d{1,3}\.\d{1,3}\b

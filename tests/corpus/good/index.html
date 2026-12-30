@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly cleanup for small machines</title>
+<meta name="description" content="Bounded journals and a weekly cleanup for small machines.">
+<meta property="og:title" content="Weekly cleanup for small machines">
+<meta property="og:description" content="Bounded journals and a weekly cleanup for small machines.">
+<meta property="og:url" content="https://example.invalid/">
+<meta property="og:image" content="https://example.invalid/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><p><a class="button" href="#setup">Set it up</a></p></header>
+<main>
+<h1>Weekly cleanup</h1>
+<section>
+<h2>What it does</h2>
+<p>A small machine fills its disk with old journals and build results long before anybody looks at it. This keeps both bounded, once a week, without a daemon of its own and without anything to watch.</p>
+<img src="dot.svg" alt="a dot" width="16" height="16">
+</section>
+<section id="setup">
+<h2>Set it up</h2>
+<p>Add the module, set the size that may be kept and the day of the week, and rebuild the machine. The first run happens on that day and says in the log what it removed and what it left.</p>
+<pre><code>services.cleanup.enable = true;</code></pre>
+</section>
+</main>
+<footer><p>Free software.</p></footer>
+</body>
+</html>

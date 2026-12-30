@@ -1,0 +1,425 @@
+{
+ "contract": 1,
+ "kind": "web.page",
+ "provenance": {
+  "loading": {
+   "piece": "cdsa",
+   "commit": "4b17030d24c50b43a36f0044c2777aeb43596940"
+  },
+  "layers": [
+   {
+    "kind": "own",
+    "source": "cdsb",
+    "commit": "60afb25fe2c0f304498353d240e4e863c10db8ac"
+   },
+   {
+    "kind": "own",
+    "source": "cdsw",
+    "commit": "3f2fb7cbccc24b2d868df9a00a70ba3c4ab36383"
+   },
+   {
+    "kind": "own",
+    "source": "cdsu",
+    "commit": "3ca2f034f35e8af66a1049f50af77dc8c7e4b7af"
+   },
+   {
+    "kind": "own",
+    "source": "cdsm",
+    "commit": "6042567469c7f74da197addcc328ce72749a036d"
+   },
+   {
+    "kind": "own",
+    "source": "cdsj",
+    "commit": "87971321bf756b9bd67539f76c367c04094afc1c"
+   },
+   {
+    "kind": "own",
+    "source": "cdsi",
+    "commit": "0c4ba428505f08d33781dc62b399bdbc2dfb1325"
+   },
+   {
+    "kind": "own",
+    "source": "cdsg",
+    "commit": "66cc497b48c17d6d154727aa418918585464bf95"
+   },
+   {
+    "kind": "own",
+    "source": "cdst",
+    "commit": "c92a6af8992e23bfe79d7eb9cca7f9637eee068f"
+   },
+   {
+    "kind": "own",
+    "source": "cdsl",
+    "commit": "aa74665d38e8817649f92c66f620e0cd3ce4345f"
+   }
+  ],
+  "entries": {
+   "look": {
+    "piece": "cdsl",
+    "commit": "aa74665d38e8817649f92c66f620e0cd3ce4345f",
+    "digest": "sha256:b90f1fbe6754b2d11f16f1ee68d51983568ad40fe85a00121a87191d2f417a79"
+   },
+   "web": {
+    "piece": "cdsw",
+    "commit": "3f2fb7cbccc24b2d868df9a00a70ba3c4ab36383",
+    "digest": "sha256:60eb9bb3a978d22de604445d923dae7ad9f55ad508a28b171ca3b68504fa9917"
+   }
+  },
+  "cdsq": {
+   "piece": "cdsq",
+   "commit": "155755a4adddde659fda34890b061dc722ab171c"
+  }
+ },
+ "checks": [
+  {
+   "id": "cdsq.look.character",
+   "category": "look",
+   "entry": "invented",
+   "field": "character",
+   "value": [
+    "quiet"
+   ],
+   "who": "model",
+   "how": "cut",
+   "ask": "cut",
+   "kept": "cut",
+   "reason": "off_style"
+  },
+  {
+   "id": "cdsq.look.polarity",
+   "category": "look",
+   "entry": "invented",
+   "field": "polarity",
+   "value": "light",
+   "who": "code",
+   "how": "cut",
+   "measure": "colour.polarity",
+   "kept": "cut",
+   "reason": "palette"
+  },
+  {
+   "id": "cdsq.look.ground",
+   "category": "look",
+   "entry": "invented",
+   "field": "ground",
+   "examples": [
+    {
+     "level": "invented",
+     "id": "wall",
+     "shows": [
+      "ground"
+     ],
+     "like": true,
+     "note": "An invented sample.",
+     "files": [
+      {
+       "path": "entries/invented/examples/wall/sample.txt",
+       "descriptor": {
+        "mediaType": "text/plain",
+        "digest": "sha256:5462ef378ef10fd629dc89263e0f212fce2e7aee45fc3c6a3840e3184d63535f",
+        "size": 9
+       }
+      }
+     ]
+    }
+   ],
+   "who": "code",
+   "how": "cut",
+   "measure": "colour.srgb",
+   "kept": "cut",
+   "reason": "palette"
+  },
+  {
+   "id": "cdsq.look.ink",
+   "category": "look",
+   "entry": "invented",
+   "field": "ink",
+   "value": "#1a1a1a",
+   "who": "code",
+   "how": "cut",
+   "measure": "colour.srgb",
+   "kept": "cut",
+   "reason": "palette"
+  },
+  {
+   "id": "cdsq.look.accent",
+   "category": "look",
+   "entry": "invented",
+   "field": "accent",
+   "value": "#0b5cad",
+   "who": "code",
+   "how": "cut",
+   "measure": "colour.srgb",
+   "kept": "cut",
+   "reason": "palette"
+  },
+  {
+   "id": "cdsq.look.contrast-min",
+   "category": "look",
+   "entry": "invented",
+   "field": "contrast-min",
+   "value": 4.5,
+   "unit": "ratio",
+   "who": "code",
+   "how": "cut",
+   "measure": "colour.contrast",
+   "kept": "cut",
+   "reason": "contrast"
+  },
+  {
+   "id": "cdsq.look.body-face",
+   "category": "look",
+   "entry": "invented",
+   "field": "body-face",
+   "value": [
+    "Georgia",
+    "serif"
+   ],
+   "who": "code",
+   "how": "cut",
+   "measure": "type.font_family",
+   "kept": "cut",
+   "reason": "type"
+  },
+  {
+   "id": "cdsq.look.mono-face",
+   "category": "look",
+   "entry": "invented",
+   "field": "mono-face",
+   "value": [
+    "monospace"
+   ],
+   "who": "code",
+   "how": "cut",
+   "measure": "type.font_family",
+   "kept": "cut",
+   "reason": "type"
+  },
+  {
+   "id": "cdsq.look.radius",
+   "category": "look",
+   "entry": "invented",
+   "field": "radius",
+   "value": 6,
+   "unit": "px",
+   "who": "code",
+   "how": "cut",
+   "measure": "shape.corner_radius",
+   "kept": "cut",
+   "reason": "off_style"
+  },
+  {
+   "id": "cdsq.look.whole.colour.contrast_composited",
+   "category": "look",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "cut",
+   "measure": "colour.contrast_composited",
+   "kept": "cut",
+   "reason": "contrast"
+  },
+  {
+   "id": "cdsq.look.whole.colour.colourblind",
+   "category": "look",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "cut",
+   "measure": "colour.colourblind",
+   "kept": "cut",
+   "reason": "palette"
+  },
+  {
+   "id": "cdsq.web.character",
+   "category": "web",
+   "entry": "invented",
+   "field": "character",
+   "value": [
+    "quiet"
+   ],
+   "who": "model",
+   "how": "cut",
+   "ask": "cut",
+   "kept": "cut",
+   "reason": "off_style"
+  },
+  {
+   "id": "cdsq.web.signature",
+   "category": "web",
+   "entry": "invented",
+   "field": "signature",
+   "value": "a ruled margin",
+   "who": "person",
+   "how": "cut",
+   "ask": "cut",
+   "kept": "cut",
+   "reason": "off_style"
+  },
+  {
+   "id": "cdsq.web.look",
+   "category": "web",
+   "entry": "invented",
+   "field": "look",
+   "value": "invented",
+   "who": "model",
+   "how": "cut",
+   "ask": "cut",
+   "kept": "cut",
+   "reason": "palette"
+  },
+  {
+   "id": "cdsq.web.content-width",
+   "category": "web",
+   "entry": "invented",
+   "field": "content-width",
+   "value": 960,
+   "unit": "px",
+   "who": "code",
+   "how": "cut",
+   "measure": "layout.content_width",
+   "kept": "cut",
+   "reason": "dimensions"
+  },
+  {
+   "id": "cdsq.web.measure",
+   "category": "web",
+   "entry": "invented",
+   "field": "measure",
+   "value": [
+    45,
+    80
+   ],
+   "unit": "characters",
+   "who": "code",
+   "how": "cut",
+   "measure": "type.line_measure",
+   "kept": "cut",
+   "reason": "type"
+  },
+  {
+   "id": "cdsq.web.section-budget",
+   "category": "web",
+   "entry": "invented",
+   "field": "section-budget",
+   "value": [
+    1,
+    7
+   ],
+   "who": "code",
+   "how": "cut",
+   "measure": "web.section_count",
+   "kept": "cut"
+  },
+  {
+   "id": "cdsq.web.weight-budget",
+   "category": "web",
+   "entry": "invented",
+   "field": "weight-budget",
+   "value": 300,
+   "unit": "KB transferred",
+   "who": "code",
+   "how": "cut",
+   "measure": "web.transfer_kb",
+   "tool": "lighthouse",
+   "kept": "cut",
+   "reason": "size"
+  },
+  {
+   "id": "cdsq.web.font-loading",
+   "category": "web",
+   "entry": "invented",
+   "field": "font-loading",
+   "value": "system-only",
+   "who": "code",
+   "how": "cut",
+   "measure": "web.font_loading",
+   "kept": "cut",
+   "reason": "type"
+  },
+  {
+   "id": "cdsq.web.share-card",
+   "category": "web",
+   "entry": "invented",
+   "field": "share-card",
+   "value": "large-card",
+   "who": "code",
+   "how": "cut",
+   "measure": "web.share_card",
+   "kept": "cut",
+   "reason": "format"
+  },
+  {
+   "id": "cdsq.web.machine-views",
+   "category": "web",
+   "entry": "invented",
+   "field": "machine-views",
+   "value": [
+    "sitemap",
+    "llms-txt"
+   ],
+   "who": "code",
+   "how": "cut",
+   "measure": "web.machine_views",
+   "kept": "cut",
+   "reason": "format"
+  },
+  {
+   "id": "cdsq.web.whole.web.vitals",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "cut",
+   "measure": "web.vitals",
+   "tool": "lighthouse",
+   "kept": "cut"
+  },
+  {
+   "id": "cdsq.web.whole.web.landmarks",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "cut",
+   "measure": "web.landmarks",
+   "tool": "axe-core",
+   "kept": "cut"
+  },
+  {
+   "id": "cdsq.web.whole.web.alt_text",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "cut",
+   "measure": "web.alt_text",
+   "tool": "axe-core",
+   "kept": "cut",
+   "reason": "alt_text"
+  },
+  {
+   "id": "cdsq.web.whole.web.reflow",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "code",
+   "how": "cut",
+   "measure": "web.reflow",
+   "kept": "cut",
+   "reason": "safe_area"
+  },
+  {
+   "id": "cdsq.web.whole",
+   "category": "web",
+   "entry": "invented",
+   "field": "whole",
+   "who": "person",
+   "how": "cut",
+   "ask": "cut",
+   "kept": "cut",
+   "reason": "off_style"
+  }
+ ],
+ "unchecked": []
+}

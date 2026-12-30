@@ -1,0 +1,30 @@
+[package]
+name = "cwbq"
+description = "The gate a finished web page passes before it goes online: faults and the design it was built by."
+version = "0.1.0"
+edition = "2024"
+repository = "https://git.corbet.ch/corbet-web/cln-cwbq.git"
+
+[dependencies]
+# Why each: see README.md.
+anyhow = "1"
+base64 = "0.23"
+brotli = "9"
+# The line every quality gate hands in: its shape and rules.
+caie = { git = "https://git.corbet.ch/corbet-ai/caie.git", rev = "bbb1d6e36dc417f248684b832e900bca61fd92d3", default-features = false }
+html5gum = "0.9"
+regex = "1"
+roxmltree = "0.21"
+rustix = { version = "1", features = ["process"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+
+[lints.rust]
+unsafe_code = "forbid"
+unused_must_use = "deny"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
